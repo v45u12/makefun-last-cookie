@@ -1,7 +1,7 @@
 import os
 
 TEXT = (
-    "It hung there like a lonely Christmas ornament, so I adopted "
+    "It dangled there like a lonely Christmas ornament, so I adopted "
     "the last cookie into my stomach for safekeeping."
 )
 
