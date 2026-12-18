@@ -1,8 +1,8 @@
 import os
 
 TEXT = (
-    "It stared like a lonely Christmas ornament, so I adopted the last "
-    "cookie into my stomach for safekeeping."
+    "It hung there like a lonely Christmas ornament, so I adopted "
+    "the last cookie into my stomach for safekeeping."
 )
 
 
